@@ -1,0 +1,11 @@
+.grafica {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.contenedor {
+  height: 400px;
+  margin-bottom: 3rem;
+}

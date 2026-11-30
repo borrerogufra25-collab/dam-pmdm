@@ -1,0 +1,16 @@
+<section class="grafica">
+  <h2>Gráfica de ejemplo con ngx-charts</h2>
+
+  <div class="contenedor">
+    <h3>Barras verticales</h3>
+    <ngx-charts-bar-vertical [results]="datos" [scheme]="colores" [xAxis]="mostrarEjeX" [yAxis]="mostrarEjeY"
+      [legend]="mostrarLeyenda" [showXAxisLabel]="mostrarEtiquetasX" [showYAxisLabel]="mostrarEtiquetasY"
+      [xAxisLabel]="etiquetaX" [yAxisLabel]="etiquetaY" (select)="onSelect($event)" />
+  </div>
+
+  <div class="contenedor">
+    <h3>Gráfico circular</h3>
+    <ngx-charts-pie-chart [results]="datos" [scheme]="colores" [legend]="true" [labels]="true"
+      (select)="onSelect($event)" />
+  </div>
+</section>
